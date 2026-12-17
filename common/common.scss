@@ -46,7 +46,7 @@ body.has-sidebar-page .wrap {
     border-radius: var(--d-border-radius);
     color: var(--primary-700);
 
-    .sidebar-section-link-prefix .prefix-icon {
+    .d-name-style-input__preview .prefix-icon {
       color: var(--primary-500);
     }
 
@@ -60,7 +60,7 @@ body.has-sidebar-page .wrap {
       background: var(--primary-low);
       color: var(--primary);
 
-      .sidebar-section-link-prefix .prefix-icon {
+      .d-name-style-input__preview .prefix-icon {
         color: var(--primary-medium);
       }
     }
@@ -105,7 +105,7 @@ body.has-sidebar-page .wrap {
   }
 }
 
-.concord-channel--dm .sidebar-section-link-prefix.image img {
+.concord-channel--dm .d-name-style-input__preview.image img {
   width: 1.25em;
   height: 1.25em;
   border-radius: 50%;
