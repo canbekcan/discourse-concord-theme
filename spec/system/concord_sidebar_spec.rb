@@ -390,7 +390,7 @@ RSpec.describe "Concord sidebar" do
         sidebar.find(
           ".sidebar-section-link.live-sidebar-participant[data-link-name='live-participant-#{voice_room.id}-#{camper.id}']",
         )
-      expect(participant).to have_css(".d-name-style-input__preview img")
+      expect(participant).to have_css(".sidebar-section-link-prefix img")
       expect(participant).to have_css(".live-participant-suffix", visible: :all)
       names = page.evaluate_script(<<~JS)
         [...document.querySelectorAll(".sidebar-section-link")].map((link) => link.dataset.linkName)
@@ -732,7 +732,7 @@ RSpec.describe "Concord sidebar" do
     visit("/latest")
 
     section = "[data-section-name='concord-section-hangouts']"
-    expect(sidebar).to have_css("#{section} .d-name-style-input__preview")
+    expect(sidebar).to have_css("#{section} .sidebar-section-link-prefix")
     screenshot("section")
 
     centres = page.evaluate_script(<<~JS)
@@ -743,7 +743,7 @@ RSpec.describe "Concord sidebar" do
         };
         return [
           centre("#{section} .sidebar-section-header-caret"),
-          centre("#{section} .d-name-style-input__preview .prefix-icon"),
+          centre("#{section} .sidebar-section-link-prefix .prefix-icon"),
         ];
       })()
     JS
