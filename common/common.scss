@@ -944,7 +944,7 @@ body.concord-topic {
   );
 
   #main-outlet {
-    padding-inline: max(0px, calc((100% - var(--concord-topic-width)) / 3));
+    padding-inline: max(0px, calc((100% - var(--concord-topic-width)) / 0)); // This area calculate post padding
   }
 
   @include viewport.from(md) {
@@ -976,4 +976,8 @@ body.concord-topic {
 
 .concord-channel-privacy-modal__shared {
   margin-top: 0;
+}
+
+.topic.body {
+  width: 100%;
 }
