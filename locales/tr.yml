@@ -1,0 +1,110 @@
+tr:
+  deprecation_notice: 'Concord artık Discourse ile birlikte geliyor. Bu kopyayı kaldırmadan önce <a href="%{url}">yerleşik Concord temasına</a> geçin.'
+  theme_metadata:
+    description: "Kenar çubuğunu kategoriler, sohbet kanalları ve sesli odalardan oluşan tek bir kanal listesiyle değiştirir."
+    settings:
+      include_tags: "Kullanıcının kenar çubuğu etiketlerini kanal olarak listeler. Şimdilik varsayılan olarak kapalıdır."
+      include_chat_channels: "Sohbet kanallarını metin kanalları olarak listeler: kullanıcının katılmış olsun veya olmasın görebildiği tüm açık kanallar (sohbet gerektirir)."
+      show_logo: "Kanal listesinin üst kısmında site adı yerine site logosunu gösterir. Logo ayarlanmamışsa ad gösterilmeye devam eder."
+      home_link: "Sunucu adı menüsünün üst kısmına ana sayfa bağlantısı ekler."
+      ai_conversations_link: "Sunucu adının yanında, başlatabilen kişiler için yapay zekâ botu sohbetlerine bağlantı gösterir (Discourse AI gerektirir)."
+      remember_last_channel: "Site adresine geri dönüldüğünde kullanıcının en son bulunduğu kanalı yeniden açar. Diğer sayfalara giden bağlantılar ve ana sayfa bağlantısı etkilenmez. Yalnızca oturum açmış kullanıcılar içindir."
+      sidebar_sections:
+        description: "Kanal listesinin bölündüğü başlıklı bölümler ve her birindeki kanallar. Kanal oluşturma penceresi bunlara ekleme yapar; hiçbir bölümde olmayan kanallar başlık olmadan en üstte listelenir."
+        schema:
+          properties:
+            name:
+              label: "Ad"
+            channels:
+              label: "Kanallar"
+              schema:
+                properties:
+                  type:
+                    label: "Tür"
+                  id:
+                    label: "Kimlik (ID)"
+                    description: "Forum için kategori ID, metin için sohbet kanalı ID, ses için oda ID, etiket için etiket ID."
+      member_list_roles: "Üye listesinde rol olarak gösterilen gruplar, bu sırayla. Çevrim içi üyeleri, diğer herkesin üzerinde ayrı bir bölümde yer alır."
+      chat_container_category: "Kanal oluşturma penceresinden oluşturulan sohbet kanallarının dayandığı kategorileri tutan kategorinin kısa adı (slug). Eksikse oluşturulur ve kanal listesinden gizlenir."
+  create_channel:
+    action: "Kanal oluştur"
+    title: "Kanal oluştur"
+    type: "Kanal türü"
+    types:
+      text:
+        title: "Metin"
+        description: "Mesajlar, görseller, GIF'ler, emojiler ve fikirler gönderin"
+      voice:
+        title: "Ses"
+        description: "Ses, video ve ekran paylaşımıyla birlikte vakit geçirin"
+      forum:
+        title: "Forum"
+        description: "Düzenli tartışmalar için bir alan oluşturun"
+    section: "Bölüm"
+    no_section: "Bölüm yok"
+    section_description: "Kanal için bir bölüm seçin veya yeni bir bölüm oluşturmak için yeni bir ad yazın."
+    name: "Kanal adı"
+    name_placeholder: "yeni-kanal"
+    private: "Özel kanal"
+    private_description: "Bu kanalı yalnızca seçilen gruplar görüntüleyebilir."
+    groups: "Bu kanala kimler erişebilir"
+    groups_required: "Özel kanal için en az bir grup seçin."
+    voice_groups_note: "Sesli kanallar bu grupların mevcut üyelerini ekler. Gruba sonradan katılan kişiler otomatik olarak erişim kazanamaz."
+    voice_members_capped: "Sesli kanala yalnızca ilk %{count} üye eklendi."
+    container_name: "Sohbet kanalları"
+    submit: "Kanal oluştur"
+  channel_menu:
+    title: "Kanal seçenekleri"
+    section_title: "Bölüm seçenekleri"
+    name: "Ad"
+    rename: "Yeniden adlandır"
+    rename_section: "Bölümü yeniden adlandır"
+    move_up: "Yukarı taşı"
+    move_down: "Aşağı taşı"
+    delete: "Sil"
+    delete_section: "Bölümü sil"
+    delete_section_confirm: "%{name} bölümü silinsin mi? Kanalları kalır ve listenin en üstüne taşınır."
+    delete_confirm: "%{name} silinsin mi? Bu işlem geri alınamaz."
+    mark_read: "Okundu olarak işaretle"
+    notifications: "Bildirimler"
+    all_posts: "Tüm gönderiler"
+    default: "Varsayılan"
+    all_messages: "Tüm mesajlar"
+    mentions_only: "Yalnızca bahsetmeler"
+    nothing: "Hiçbiri"
+    mute: "Sessize al"
+    copy_link: "Bağlantıyı kopyala"
+    link_copied: "Bağlantı kopyalandı"
+    move_to_section: "Bölüme taşı"
+    no_section: "Bölüm yok"
+    close_dm: "Sohbeti kapat"
+    privacy: "Gizlilik"
+    new_section: "Yeni bölüm…"
+    create_section: "Bölüm oluştur"
+  channel_privacy:
+    title: "%{name} için gizlilik"
+    shared: "Bu kanal, görüntüleme izinlerini forum kanalının da kullandığı %{category} kategorisinden alır. İzinleri o kategorinin güvenlik ayarlarından değiştirin."
+    open_category: "Kategori güvenliğini aç"
+    voice_groups: "Bu grupların üyelerini ekle"
+    required_groups: "Alt kategorileri kullandığı için her zaman dahildir: %{groups}"
+    public_subcategory: "%{name} alt kategorisi herkese açık olduğu sürece özel yapılamaz."
+    private_parent: "%{name} üst kategorisi özel olduğu için özel kalır."
+    parent_groups: "Yalnızca %{name} kategorisini görebilen gruplar eklenebilir: %{groups}."
+    voice_note: "Mevcut üyelerini ekler. Gruba sonradan katılan kişiler erişim kazanamaz; birini çıkarmak için odanın üye listesini kullanın."
+  ai_conversations: "Yapay zekâ sohbetleri"
+  back_to_channels: "Tüm kanallara dön"
+  direct_messages:
+    title: "Doğrudan mesajlar"
+    new: "Yeni DM veya grup sohbeti"
+  channel_header:
+    back: "%{name} kanalına dön"
+    more: "Daha fazla"
+    threads: "Konu dizileri"
+    pins: "Sabitlenmiş mesajlar"
+    member_list: "Üye listesi"
+    settings: "Kanal ayarları"
+    exit_admin: "Yöneticiden çık"
+  member_list:
+    title: "Üyeler"
+    online: "Çevrim içi"
+    offline: "Çevrim dışı"
