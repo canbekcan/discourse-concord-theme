@@ -944,7 +944,7 @@ body.concord-topic {
   );
 
   #main-outlet {
-    padding-inline: max(0px, calc((100% - var(--concord-topic-width)) / 0)); // This area calculate post padding
+    padding-inline: max(0px, calc((100% - var(--concord-topic-width)) / 0)) !important; // This area calculate post padding
   }
 
   @include viewport.from(md) {
